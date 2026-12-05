@@ -16,7 +16,7 @@
 <a class="skip-link" href="#main" data-i18n="nav.skip">Skip to main content</a>
 <header class="site-header">
   <div class="wrap header-row">
-    <a class="brand" href="index.html" data-internal><span data-sprite="flower" data-px="2"></span><span>Dilyara</span></a>
+    <a class="brand" href="index.html" data-internal data-i18n-aria-label="brand.home" aria-label="Dilyara — home"><span data-sprite="flower" data-px="2"></span><span>Dilyara</span></a>
     <nav id="site-nav" class="site-nav" aria-label="Main">
       <ul>
         <li><a href="index.html" data-internal data-i18n="nav.home">Home</a></li>
@@ -27,13 +27,14 @@
       </ul>
     </nav>
     <div class="lang-switch" role="group" data-i18n-aria-label="lang.label" aria-label="Choose language">
-      <button type="button" data-lang="kk" lang="kk" aria-pressed="false" title="Қазақша">KZ</button>
-      <button type="button" data-lang="ru" lang="ru" aria-pressed="false" title="Русский">RU</button>
-      <button type="button" data-lang="en" lang="en" aria-pressed="false" title="English">EN</button>
+      <button type="button" data-lang="kk" lang="kk" aria-pressed="false" aria-label="Қазақша">KZ</button>
+      <button type="button" data-lang="ru" lang="ru" aria-pressed="false" aria-label="Русский">RU</button>
+      <button type="button" data-lang="en" lang="en" aria-pressed="false" aria-label="English">EN</button>
     </div>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n="nav.menu">Menu</button>
   </div>
 </header>
+<noscript><p class="noscript wrap">Бұл сайт мәтінді үш тілде көрсету үшін JavaScript-ті қажет етеді. · Для показа текста на трёх языках сайту нужен JavaScript. · This site needs JavaScript to show its text in Kazakh, Russian and English.</p></noscript>
 
 <main id="main">
   <section class="page-head" id="top">
@@ -49,7 +50,7 @@
         <span data-sprite="mail" data-px="4"></span>
         <div><div class="muted" data-i18n="contact.emailLabel">Email</div><a href="mailto:dilaranohat@gmail.com">dilaranohat@gmail.com</a></div>
       </div>
-      <form class="card form" id="contact-form" data-to="dilaranohat@gmail.com" novalidate>
+      <form class="card form" id="contact-form" data-to="dilaranohat@gmail.com" action="mailto:dilaranohat@gmail.com" method="post" enctype="text/plain" novalidate>
         <h2 style="font-size:1.3rem" data-i18n="contact.formTitle">Send a message</h2>
         <div class="field">
           <label for="name" data-i18n="contact.name">Your name</label>

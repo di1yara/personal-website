@@ -71,7 +71,7 @@
     }
 
     renderFavourites(lang);
-    clearFormErrors();
+    retranslateErrors();
     storeLang(lang);
   }
 
@@ -153,7 +153,8 @@
     }
   }
 
-  function clearFormErrors() {
+  /* re-translate visible error messages after a language change */
+  function retranslateErrors() {
     var msgs = document.querySelectorAll(".field-error[data-err]");
     for (var i = 0; i < msgs.length; i++) {
       /* re-translate visible errors when the language changes */

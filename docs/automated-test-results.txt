@@ -1,0 +1,18 @@
+T01 | PASS | Every page loads in kk/ru/en without JavaScript errors | 18 page/language combinations
+T02 | PASS | Language buttons change text, <html lang>, <title> and meta description | Дильяра Нохат / Дильяра Нохат / Dilyara Nokhat
+T03 | PASS | Chosen language is kept when navigating to another page | Менің білімім
+T04 | PASS | No horizontal scrolling at 360, 768 and 1280 px on all pages | 18 checks
+T05 | PASS | All internal links and image sources point to existing files | 84 references checked
+T06 | PASS | Every image has alt text and loads (life page: 12 posters) | 14 images
+T07 | PASS | Empty contact form shows translated errors and focuses the first bad field | kk: "Атыңызды енгізіңіз (кемінде 2 таңба)." → en: "Please enter your name (at least 2 characters)."
+T08 | PASS | Invalid email is rejected; valid form builds a mailto link and shows status | status shown: Opening your email app. If nothing opens…
+T09 | PASS | Keyboard: first Tab focuses the skip link, which moves to <main> | ok
+T10 | PASS | Mobile menu: button toggles aria-expanded, Escape closes it | ok
+T11 | PASS | Graceful failure: a missing poster is replaced by the pixel icon | 1 card fell back to icon
+T12 | PASS | 404 page keeps its styles when served at a nested URL | css + js loaded
+T13 | PASS | Without JavaScript: notice shown, mobile nav visible, form falls back to mailto | ok
+T14 | PASS | Each page has exactly one <h1>, UTF-8 charset and a viewport meta | 6 pages
+T15 | PASS | Kazakh letters (ә ғ қ ң ө ұ ү һ і) are present and rendered as text | found: ә ғ қ ң ө ұ ү і
+T16 | PASS | URL parameter ?lang= cannot inject markup (whitelist) | fell back to kk
+
+16/16 passed

@@ -5,6 +5,7 @@
 window.I18N = {
   kk: {
     "lang.name": "Қазақша",
+    "brand.home": "Дильяра — басты бет",
     "lang.label": "Тілді таңдау",
     "nav.skip": "Негізгі мазмұнға өту",
     "nav.menu": "Мәзір",
@@ -151,6 +152,7 @@ window.I18N = {
 
   ru: {
     "lang.name": "Русский",
+    "brand.home": "Дильяра — главная",
     "lang.label": "Выбор языка",
     "nav.skip": "Перейти к основному содержанию",
     "nav.menu": "Меню",
@@ -297,6 +299,7 @@ window.I18N = {
 
   en: {
     "lang.name": "English",
+    "brand.home": "Dilyara — home",
     "lang.label": "Choose language",
     "nav.skip": "Skip to main content",
     "nav.menu": "Menu",

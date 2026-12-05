@@ -22,5 +22,13 @@ for (const f of html) {
     if (!all.has(m[1])) { console.log(`UNKNOWN key in ${f}: ${m[1]}`); problems++; }
   }
 }
+// keys used from JavaScript (not visible in HTML)
+const jsKeys = ["poster.alt", "contact.ok", "contact.subject", "contact.err.name", "contact.err.email", "contact.err.message"];
+for (const p of ["home", "education", "life", "projects", "contact", "404"]) jsKeys.push(`meta.${p}.title`, `meta.${p}.desc`);
+for (const f of ctx.window.FAVOURITES) {
+  jsKeys.push(f.type);
+  for (const l of langs) if (!String(f[l] || "").trim()) { console.log(`FAVOURITE ${f.id} has no ${l} title`); problems++; }
+}
+for (const key of jsKeys) if (!all.has(key)) { console.log(`UNKNOWN key used in JS: ${key}`); problems++; }
 console.log(problems ? `${problems} problem(s)` : `OK: ${all.size} keys x ${langs.length} languages`);
 process.exit(problems ? 1 : 0);
