@@ -203,9 +203,11 @@
         var lang = this.getAttribute("data-lang");
         applyLang(lang);
         /* keep URL shareable without reloading */
-        var url = new URL(window.location.href);
-        url.searchParams.set("lang", lang);
-        window.history.replaceState(null, "", url.toString());
+        try {
+          var url = new URL(window.location.href);
+          url.searchParams.set("lang", lang);
+          window.history.replaceState(null, "", url.toString());
+        } catch (e) { /* some browsers block this for local files; language still changes */ }
       });
     }
     applyLang(detectLang());
