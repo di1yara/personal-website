@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dilyara — Home</title>
+<meta name="description" content="Dilyara, a 3rd-year Information Systems student at KBTU. Studies, hobbies, projects and plans.">
+<meta name="theme-color" content="#f7f3ea">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Pixelify+Sans:wght@500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+<a class="skip-link" href="#main" data-i18n="nav.skip">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="index.html" data-internal><span data-sprite="flower" data-px="2"></span><span>Dilyara</span></a>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html" data-internal data-i18n="nav.home" aria-current="page">nav.home</a></li>
+        <li><a href="education.html" data-internal data-i18n="nav.education">nav.education</a></li>
+        <li><a href="life.html" data-internal data-i18n="nav.life">nav.life</a></li>
+        <li><a href="projects.html" data-internal data-i18n="nav.projects">nav.projects</a></li>
+        <li><a href="contact.html" data-internal data-i18n="nav.contact">nav.contact</a></li>
+      </ul>
+    </nav>
+    <div class="lang-switch" role="group" data-i18n-aria-label="lang.label" aria-label="Choose language">
+      <button type="button" data-lang="kk" lang="kk" aria-pressed="false" title="Қазақша">KZ</button>
+      <button type="button" data-lang="ru" lang="ru" aria-pressed="false" title="Русский">RU</button>
+      <button type="button" data-lang="en" lang="en" aria-pressed="false" title="English">EN</button>
+    </div>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n="nav.menu">Menu</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="reveal">
+        <p class="hero-kicker" data-i18n="home.kicker">Hi, I'm</p>
+        <h1 data-i18n="home.name">Dilyara</h1>
+        <p class="hero-nick cursor" data-i18n="home.nick">people close to me call me Dilika</p>
+        <p class="hero-lead" data-i18n="home.lead">I'm a 3rd-year Information Systems student at KBTU.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="education.html" data-internal><span data-i18n="home.cta1">About my studies</span> →</a>
+          <a class="btn btn-ghost" href="contact.html" data-internal><span data-i18n="home.cta2">Write to me</span> ✉</a>
+        </div>
+      </div>
+      <div class="hero-art reveal">
+        <figure class="photo-frame" style="margin:0">
+          <img src="assets/img/dilyara.jpg" width="560" height="613" data-i18n-alt="home.photoAlt" alt="Dilyara wearing glasses, sitting at a café table with autumn trees behind her">
+          <figcaption class="photo-caption"><span>Dilika.exe</span><span data-sprite="heart" data-px="2"></span></figcaption>
+        </figure>
+        <div class="bubble" aria-hidden="true"><span data-i18n="home.bubble">DREAMS LOADING...</span><span class="bubble-bar"></span></div>
+        <span class="deco deco-flower-1 float" data-sprite="flower" data-px="5" aria-hidden="true"></span>
+        <span class="deco deco-cat" data-sprite="cat" data-px="4" aria-hidden="true"></span>
+        <span class="deco deco-spark-1 twinkle" data-sprite="sparkle" data-px="4" aria-hidden="true"></span>
+        <span class="deco deco-spark-2 twinkle" data-sprite="star" data-px="3" aria-hidden="true"></span>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span><span data-sprite="heart" data-px="2"></span><span data-i18n="home.ticker1">NOW</span></span><span><span data-sprite="sparkle" data-px="2"></span><span data-i18n="home.ticker2">LEARNING CHINESE</span></span><span><span data-sprite="heart" data-px="2"></span><span data-i18n="home.ticker1">NOW</span></span><span><span data-sprite="sparkle" data-px="2"></span><span data-i18n="home.ticker2">LEARNING CHINESE</span></span><span><span data-sprite="heart" data-px="2"></span><span data-i18n="home.ticker1">NOW</span></span><span><span data-sprite="sparkle" data-px="2"></span><span data-i18n="home.ticker2">LEARNING CHINESE</span></span><span><span data-sprite="heart" data-px="2"></span><span data-i18n="home.ticker1">NOW</span></span><span><span data-sprite="sparkle" data-px="2"></span><span data-i18n="home.ticker2">LEARNING CHINESE</span></span>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="wrap">
+      <span class="tag"><span data-sprite="sparkle" data-px="2"></span><span data-i18n="home.aboutTag">About me</span></span>
+<h2 data-i18n="home.aboutTitle">Me in short</h2>
+      <ul class="grid grid-4">
+        <li class="card feature"><div class="sprite-wrap" data-sprite="cap" data-px="4"></div><h3 data-i18n="home.c1.t">Study</h3><p data-i18n="home.c1.d"></p></li>
+        <li class="card feature"><div class="sprite-wrap" data-sprite="book" data-px="4"></div><h3 data-i18n="home.c2.t">Languages</h3><p data-i18n="home.c2.d"></p></li>
+        <li class="card feature"><div class="sprite-wrap" data-sprite="star" data-px="5"></div><h3 data-i18n="home.c3.t">Community</h3><p data-i18n="home.c3.d"></p></li>
+        <li class="card feature"><div class="sprite-wrap" data-sprite="rocket" data-px="4"></div><h3 data-i18n="home.c4.t">Goal</h3><p data-i18n="home.c4.d"></p></li>
+      </ul>
+      <p style="margin-top:22px"><a class="more-link" href="life.html" data-internal><span data-i18n="home.more">Read more</span> →</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <div class="footer-garden" aria-hidden="true">
+      <span data-sprite="flower" data-px="2"></span><span data-sprite="sparkle" data-px="2" class="twinkle"></span><span data-sprite="cat" data-px="2"></span>
+    </div>
+    <p style="margin:0">© 2026 Dilyara Nokhat · <span data-i18n="footer.made">Built with AI assistance (Claude); I checked every text and line of code myself.</span></p>
+    <p style="margin:0"><a href="contact.html#privacy" data-internal data-i18n="footer.privacy">Privacy</a> · <a href="#top" data-i18n="footer.top">Back to top</a></p>
+  </div>
+</footer>
+<script src="js/sprites.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
