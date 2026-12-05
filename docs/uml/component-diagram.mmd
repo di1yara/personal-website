@@ -1,0 +1,48 @@
+classDiagram
+  direction LR
+  class HTMLPages {
+    index / education / life / projects / contact / 404
+    data-i18n keys
+    data-sprite placeholders
+  }
+  class main_js {
+    LANGS = kk, ru, en
+    detectLang()
+    applyLang(lang)
+    t(lang, key)
+    renderFavourites(lang)
+    initMenu()
+    initForm()
+    retranslateErrors()
+  }
+  class i18n_js {
+    I18N.kk / I18N.ru / I18N.en
+    FAVOURITES[12]
+  }
+  class sprites_js {
+    PALETTE
+    SPRITES
+    render(name, size)
+    paint(root)
+  }
+  class style_css {
+    design tokens (:root)
+    components
+    breakpoints 820/560/360
+  }
+  class Assets {
+    img/dilyara.jpg
+    img/sauda.jpg
+    img/posters/*.jpg
+  }
+  class htaccess {
+    UTF-8, HTTPS redirect
+    ErrorDocument 404
+    security headers / CSP
+  }
+  HTMLPages --> main_js : loads
+  HTMLPages --> style_css : styled by
+  main_js --> i18n_js : reads text
+  main_js --> sprites_js : draws icons
+  main_js --> Assets : poster URLs
+  htaccess ..> HTMLPages : serves

@@ -1,0 +1,27 @@
+Software Engineering - TSIS #01 - Nokhat Dilyara
+
+Public HTTPS URL:    https://dilyara-nokhat.free.nf
+Repository:          https://github.com/di1yara/personal-website
+Final commit:        {{FINAL_COMMIT}}  (tag v1.0)
+Launch date:         5 December 2026 (first upload), 6 December 2026 (final release)
+Vibe-coding tool:    Claude (Anthropic), Claude app, model claude-sonnet-5-5
+Test credentials:    none - the site has no login
+
+Pages: index.html (Home), education.html, life.html (hobbies, achievements,
+favourite anime & series), projects.html (projects & plans), contact.html
+(contact form + privacy statement), 404.html. Language switch KZ / RU / EN
+in the header of every page.
+
+Known limitations:
+- InfinityFree free subdomains cannot use a custom SSL certificate; HTTPS is
+  provided by InfinityFree's shared (system-wide) certificate.
+- Translated text is inserted by JavaScript; without JavaScript the visitor
+  sees English navigation and a notice in three languages.
+- The contact form does not send e-mail itself: it opens the visitor's e-mail
+  app (mailto:). Free hosting has no server-side mail and nothing is stored.
+- Fonts are loaded from Google Fonts (disclosed in the privacy statement).
+- The 12 anime/series posters are copyrighted by the credited owners and are
+  shown for non-commercial reference only; removed on request.
+- InfinityFree shows a JavaScript security check on the first visit, which can
+  block some bots and link previews; free hosting has daily usage limits.
+- Custom security headers in .htaccess may be ignored by the free host.

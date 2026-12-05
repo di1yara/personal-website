@@ -1,0 +1,9 @@
+flowchart TD
+  H["Home<br/>index.html"] --> E["Education<br/>education.html"]
+  H --> L["Hobbies & favourites<br/>life.html"]
+  H --> P["Projects & plans<br/>projects.html"]
+  H --> C["Contact & privacy<br/>contact.html"]
+  C --> PR["#privacy section"]
+  X["Any unknown URL"] -.-> N["404.html"]
+  N --> H
+  LS(["Header on every page:<br/>menu + KZ / RU / EN switch"]) --- H

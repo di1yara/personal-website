@@ -1,0 +1,21 @@
+sequenceDiagram
+  actor V as Visitor
+  participant B as Browser (page)
+  participant M as main.js
+  participant D as i18n.js (I18N dictionary)
+  participant S as localStorage
+  V->>B: opens page (e.g. /life.html?lang=kk)
+  B->>M: DOMContentLoaded → init()
+  M->>M: detectLang(): ?lang → saved → navigator → "kk"
+  M->>S: getItem("site-lang") (try/catch)
+  M->>D: t(lang, key) for every [data-i18n]
+  M->>B: set text, alt, aria-label, <html lang>, <title>, meta description
+  M->>B: add ?lang= to internal links, render favourites
+  V->>B: clicks "RU"
+  B->>M: click handler
+  M->>D: look up all keys in "ru"
+  M->>B: replace texts, aria-pressed="true" on RU
+  M->>S: setItem("site-lang","ru") (ignored if blocked)
+  M->>B: history.replaceState(?lang=ru) (try/catch)
+  V->>B: clicks "Education" link (href=education.html?lang=ru)
+  B->>M: new page loads already in Russian
