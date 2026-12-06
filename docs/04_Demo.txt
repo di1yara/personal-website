@@ -2,7 +2,7 @@ Software Engineering - TSIS #01 - Nokhat Dilyara
 
 Public HTTPS URL:    https://dilyara-nokhat.free.nf
 Repository:          https://github.com/di1yara/personal-website
-Final commit:        {{FINAL_COMMIT}}  (tag v1.0)
+Final commit:        11377fc  (tag v1.0; last change to the site files)
 Launch date:         5 December 2026 (first upload), 6 December 2026 (final release)
 Vibe-coding tool:    Claude (Anthropic), Claude app, model claude-sonnet-5-5
 Test credentials:    none - the site has no login
